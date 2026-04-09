@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo da Senha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+<div id="app">
+  <h2 class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden">Jogo da Senha — complete regras progressivas para criar uma senha válida</h2>
+  <h1>O Jogo da Senha</h1>
+  <p class="sub">Sua senha deve satisfazer todas as regras abaixo. Boa sorte...</p>
+  <input type="text" id="pwd" placeholder="Digite sua senha aqui..." autocomplete="off" spellcheck="false"/>
+  <div id="strength-bar"><div id="strength-fill"></div></div>
+  <p class="rules-title">Regras</p>
+  <div id="rules-container"></div>
+  <div id="congrats">
+    <h2>🎉 Parabéns!</h2>
+    <p>Você criou uma senha que satisfaz todas as <span id="rule-count"></span> regras. Impressionante!</p>
+    <button id="restart">Jogar novamente</button>
+  </div>
+</div>
+<script src="index.js"></script>
+</body>
+</html>
